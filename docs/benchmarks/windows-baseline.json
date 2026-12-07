@@ -1,0 +1,1010 @@
+{
+  "measured_on": "2026-12-07",
+  "benchmark_executable_sha256": "5ce7cae15b27fa3cbe56a034c4f5b5676d2d091e8e7f66cc488256de0ddb63b1",
+  "platform": "Microsoft Windows NT 10.0.26300.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13500H",
+  "build": "CGO_ENABLED=0 go build -mod=readonly -trimpath -buildvcs=false",
+  "results": {
+    "noop_1": [
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 1,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 17303200,
+        "submission_elapsed_ns": 17303200,
+        "submission_per_second": 866891.6732165148,
+        "completion_per_second": 866891.6732165148,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 3084,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 1,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 518600
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 514800,
+          "p99": 528000
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 514800,
+          "p99": 528000
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 1,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 18215800,
+        "submission_elapsed_ns": 18215800,
+        "submission_per_second": 823460.9514816807,
+        "completion_per_second": 823460.9514816807,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 2909,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 1,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 520200
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 517100,
+          "p99": 532100
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 517200,
+          "p99": 532900
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 1,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 17162200,
+        "submission_elapsed_ns": 17162200,
+        "submission_per_second": 874013.8210718906,
+        "completion_per_second": 874013.8210718906,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 3098,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 1,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516700
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 515400,
+          "p99": 524800
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 515600,
+          "p99": 525000
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "noop_4": [
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 13290000,
+        "submission_elapsed_ns": 13290000,
+        "submission_per_second": 1128668.1715575622,
+        "completion_per_second": 1128668.1715575622,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1521,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 517800
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 520400
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 524300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 16341100,
+        "submission_elapsed_ns": 15810300,
+        "submission_per_second": 948748.6005958142,
+        "completion_per_second": 917930.8614475158,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1864,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 519700
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 530300
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 530300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 13650200,
+        "submission_elapsed_ns": 13650200,
+        "submission_per_second": 1098884.998022007,
+        "completion_per_second": 1098884.998022007,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1691,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 518400
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 527300
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 527300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "noop_8": [
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 8,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 13516700,
+        "submission_elapsed_ns": 13516700,
+        "submission_per_second": 1109738.3237032709,
+        "completion_per_second": 1109738.3237032709,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1090,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 8,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516000
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 520800
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 522500
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 8,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 13568700,
+        "submission_elapsed_ns": 13568700,
+        "submission_per_second": 1105485.4186473282,
+        "completion_per_second": 1105485.4186473282,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1291,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 8,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516400
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 522000
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 523100
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "noop",
+        "admission": "wait",
+        "jobs": 15000,
+        "workers": 8,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 13158200,
+        "submission_elapsed_ns": 13158200,
+        "submission_per_second": 1139973.5526135794,
+        "completion_per_second": 1139973.5526135794,
+        "accepted": 15000,
+        "rejected": 0,
+        "backpressure_waits": 1172,
+        "retry_count": 0,
+        "succeeded": 15000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 8,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516200
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 520800
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 522100
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "cpu_4": [
+      {
+        "workload": "cpu",
+        "admission": "wait",
+        "jobs": 3000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 9924200,
+        "submission_elapsed_ns": 9924200,
+        "submission_per_second": 302291.36857378937,
+        "completion_per_second": 302291.36857378937,
+        "accepted": 3000,
+        "rejected": 0,
+        "backpressure_waits": 2001,
+        "retry_count": 0,
+        "succeeded": 3000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 31,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 525200
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 523900,
+          "p99": 530100
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 518000
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 524000,
+          "p99": 557800
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "cpu",
+        "admission": "wait",
+        "jobs": 3000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 9946100,
+        "submission_elapsed_ns": 9946100,
+        "submission_per_second": 301625.76286182523,
+        "completion_per_second": 301625.76286182523,
+        "accepted": 3000,
+        "rejected": 0,
+        "backpressure_waits": 2031,
+        "retry_count": 0,
+        "succeeded": 3000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 524400
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 523700,
+          "p99": 533400
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516700
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 523700,
+          "p99": 533400
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "cpu",
+        "admission": "wait",
+        "jobs": 3000,
+        "workers": 4,
+        "capacity": 32,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 9860000,
+        "submission_elapsed_ns": 9860000,
+        "submission_per_second": 304259.6348884381,
+        "completion_per_second": 304259.6348884381,
+        "accepted": 3000,
+        "rejected": 0,
+        "backpressure_waits": 1975,
+        "retry_count": 0,
+        "succeeded": 3000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 32,
+        "peak_active": 4,
+        "peak_outstanding": 32,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 522100
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 521500,
+          "p99": 522700
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 516300
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 521600,
+          "p99": 529900
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "io_wait": [
+      {
+        "workload": "io",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 392753000,
+        "submission_elapsed_ns": 386392900,
+        "submission_per_second": 2588.03927297836,
+        "completion_per_second": 2546.129501238692,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 929,
+        "retry_count": 0,
+        "succeeded": 1000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 17393400,
+          "p99": 44746700
+        },
+        "queue_wait_ns": {
+          "p50": 4750800,
+          "p95": 4852600,
+          "p99": 4875500
+        },
+        "execution_ns": {
+          "p50": 1588300,
+          "p95": 1634300,
+          "p99": 1662300
+        },
+        "end_to_end_ns": {
+          "p50": 6327700,
+          "p95": 6443800,
+          "p99": 6480300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "io",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 390790600,
+        "submission_elapsed_ns": 384435500,
+        "submission_per_second": 2601.216588998675,
+        "completion_per_second": 2558.915183732669,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 932,
+        "retry_count": 0,
+        "succeeded": 1000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 17230300,
+          "p99": 39140700
+        },
+        "queue_wait_ns": {
+          "p50": 4747500,
+          "p95": 4863000,
+          "p99": 4959000
+        },
+        "execution_ns": {
+          "p50": 1585300,
+          "p95": 1641600,
+          "p99": 1770600
+        },
+        "end_to_end_ns": {
+          "p50": 6311900,
+          "p95": 6476700,
+          "p99": 6557400
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "io",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 391860900,
+        "submission_elapsed_ns": 385483000,
+        "submission_per_second": 2594.148120669394,
+        "completion_per_second": 2551.925951275057,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 928,
+        "retry_count": 0,
+        "succeeded": 1000,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 16594600,
+          "p99": 46533200
+        },
+        "queue_wait_ns": {
+          "p50": 4755800,
+          "p95": 4919000,
+          "p99": 5204300
+        },
+        "execution_ns": {
+          "p50": 1590000,
+          "p95": 1642200,
+          "p99": 1999500
+        },
+        "end_to_end_ns": {
+          "p50": 6327800,
+          "p95": 6512200,
+          "p99": 6771900
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "mixed_4": [
+      {
+        "workload": "mixed",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 17555600,
+        "submission_elapsed_ns": 15959300,
+        "submission_per_second": 62659.38982286191,
+        "completion_per_second": 56961.881109161746,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 366,
+        "retry_count": 200,
+        "succeeded": 900,
+        "failed": 100,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 1110800,
+          "p99": 1671800
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 1630200,
+          "p99": 1671800
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "mixed",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 21917800,
+        "submission_elapsed_ns": 20315000,
+        "submission_per_second": 49224.71080482402,
+        "completion_per_second": 45625.01710938141,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 344,
+        "retry_count": 200,
+        "succeeded": 900,
+        "failed": 100,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 1648700,
+          "p99": 1756200
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 503900
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 1696000,
+          "p99": 1756200
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "mixed",
+        "admission": "wait",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 20600400,
+        "submission_elapsed_ns": 19026000,
+        "submission_per_second": 52559.655208661825,
+        "completion_per_second": 48542.74674278169,
+        "accepted": 1000,
+        "rejected": 0,
+        "backpressure_waits": 311,
+        "retry_count": 200,
+        "succeeded": 900,
+        "failed": 100,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 1623100,
+          "p99": 1748200
+        },
+        "queue_wait_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "execution_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "end_to_end_ns": {
+          "p50": 0,
+          "p95": 1694400,
+          "p99": 1748200
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ],
+    "io_reject": [
+      {
+        "workload": "io",
+        "admission": "reject",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 6397300,
+        "submission_elapsed_ns": 0,
+        "submission_per_second": 0,
+        "completion_per_second": 2501.05513263408,
+        "accepted": 16,
+        "rejected": 984,
+        "backpressure_waits": 0,
+        "retry_count": 0,
+        "succeeded": 16,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "queue_wait_ns": {
+          "p50": 1637500,
+          "p95": 4793000,
+          "p99": 4793000
+        },
+        "execution_ns": {
+          "p50": 1595400,
+          "p95": 1637500,
+          "p99": 1637500
+        },
+        "end_to_end_ns": {
+          "p50": 3197600,
+          "p95": 6397300,
+          "p99": 6397300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "io",
+        "admission": "reject",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 6231200,
+        "submission_elapsed_ns": 0,
+        "submission_per_second": 0,
+        "completion_per_second": 2567.723712928489,
+        "accepted": 16,
+        "rejected": 984,
+        "backpressure_waits": 0,
+        "retry_count": 0,
+        "succeeded": 16,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "queue_wait_ns": {
+          "p50": 1506200,
+          "p95": 4627000,
+          "p99": 4627000
+        },
+        "execution_ns": {
+          "p50": 1521900,
+          "p95": 1604200,
+          "p99": 1604200
+        },
+        "end_to_end_ns": {
+          "p50": 3028100,
+          "p95": 6231200,
+          "p99": 6231200
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      },
+      {
+        "workload": "io",
+        "admission": "reject",
+        "jobs": 1000,
+        "workers": 4,
+        "capacity": 16,
+        "producers": 8,
+        "warmup_jobs": 0,
+        "elapsed_ns": 6192300,
+        "submission_elapsed_ns": 0,
+        "submission_per_second": 0,
+        "completion_per_second": 2583.854141433716,
+        "accepted": 16,
+        "rejected": 984,
+        "backpressure_waits": 0,
+        "retry_count": 0,
+        "succeeded": 16,
+        "failed": 0,
+        "cancelled": 0,
+        "peak_ready": 16,
+        "peak_active": 4,
+        "peak_outstanding": 16,
+        "submit_latency_ns": {
+          "p50": 0,
+          "p95": 0,
+          "p99": 0
+        },
+        "queue_wait_ns": {
+          "p50": 1507600,
+          "p95": 4649600,
+          "p99": 4649600
+        },
+        "execution_ns": {
+          "p50": 1507900,
+          "p95": 1634100,
+          "p99": 1634100
+        },
+        "end_to_end_ns": {
+          "p50": 3015500,
+          "p95": 6192300,
+          "p99": 6192300
+        },
+        "go_version": "go1.27.4",
+        "goos": "windows",
+        "goarch": "amd64",
+        "gomaxprocs": 16
+      }
+    ]
+  }
+}

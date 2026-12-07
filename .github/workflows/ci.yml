@@ -1,0 +1,75 @@
+name: Verification
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CGO_ENABLED: '0'
+  GOTOOLCHAIN: 'local'
+  GOWORK: 'off'
+
+jobs:
+  verify:
+    name: Concurrent Task Queue (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Verify native tests, race detector, documents and CLI
+        run: python -B scripts/verify.py --race
+      - name: Scan verified Go executable
+        shell: pwsh
+        run: |
+          $receipt = Get-Content -LiteralPath 'bin/verification/verification.json' -Raw | ConvertFrom-Json
+          $executable = Join-Path 'bin/verification' $receipt.binaries[0].filename
+          go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 -mode=binary $executable
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Package exact source and reproduce native executable
+        shell: pwsh
+        run: python -B scripts/release_source.py --commit $env:GITHUB_SHA
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: concurrent-task-queue-${{ matrix.os }}
+          path: bin/release/v0.1.0/${{ github.sha }}/
+          if-no-files-found: error
+          retention-days: 30
+
+  secrets:
+    name: Reachable history secret scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Scan reachable commits with redacted findings
+        run: go run github.com/zricethezav/gitleaks/v8@v8.30.1 git --redact=100 --no-banner --log-opts='--all --full-history' .

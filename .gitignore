@@ -1,0 +1,6 @@
+/bin/
+/dist/
+/concurrent-task-queue
+/concurrent-task-queue.exe
+*.test
+__pycache__/
